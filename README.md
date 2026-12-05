@@ -174,7 +174,6 @@ sudo apt-get install -y docker.io git   # install Docker + Git (-y = auto yes)
 sudo systemctl start docker             # start Docker now
 sudo systemctl enable docker            # start Docker on every reboot
 sudo usermod -aG docker ubuntu          # allow 'ubuntu' user to run docker without sudo
-exit                                    # log out so the group change applies
 ```
 
 Connect again (Step 4), then check:
@@ -189,7 +188,7 @@ docker ps          # should show an empty table, no "permission denied"
 ## Step 6: Clone, build and run the container
 
 ```bash
-git clone https://github.com/<your-username>/medical-insurance-price-pred-aws-ec2-docker.git
+git clone https://github.com/ajeetuk/medical-insurance-price-pred-aws-ec2-docker.git
 cd medical-insurance-price-pred-aws-ec2-docker
 
 docker build -t fastapi-insurance:latest .
