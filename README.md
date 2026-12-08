@@ -179,8 +179,8 @@ sudo usermod -aG docker ubuntu          # allow 'ubuntu' user to run docker with
 Connect again (Step 4), then check:
 
 ```bash
-docker --version
-docker ps          # should show an empty table, no "permission denied"
+sudo docker --version
+sudo docker ps          # should show an empty table, no "permission denied"
 ```
 
 ---
@@ -191,9 +191,9 @@ docker ps          # should show an empty table, no "permission denied"
 git clone https://github.com/ajeetuk/medical-insurance-price-pred-aws-ec2-docker.git
 cd medical-insurance-price-pred-aws-ec2-docker
 
-docker build -t fastapi-insurance:latest .
+sudo docker build -t fastapi-insurance:latest .
 
-docker run -d -p 8000:8000 --name fastapi-app --restart unless-stopped fastapi-insurance:latest
+sudo docker run -d -p 8000:8000 --name fastapi-app --restart unless-stopped fastapi-insurance:latest
 ```
 
 | Flag | Meaning |
